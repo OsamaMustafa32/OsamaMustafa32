@@ -1,12 +1,40 @@
-## Hi there 👋
-I'm Osama Mustafa, a Data Analyst at Turing, currently working on fine-tuning and evaluating multimodal LLM models. My expertise spans building end-to-end data pipelines, real-time streaming systems, and cloud-scale data lakehouses. I am passionate about scalable data architectures and actively seeking opportunities in data engineering.
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![Apache Hive](https://img.shields.io/badge/Apache%20Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white) ![Data Warehousing](https://img.shields.io/badge/Data%20Warehousing-4285F4?style=for-the-badge&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![ApacheCassandra](https://img.shields.io/badge/cassandra-%231287B1.svg?style=for-the-badge&logo=apache-cassandra&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white) ![VSCode](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osama-mustafa-526bb6168/) 
-[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=flat&logo=github&logoColor=white)](https://github.com/OsamaMustafa32)
+<div align="center">
+
+# Hi, I'm Osama Mustafa 👋
+
+**Data Engineer (2 YOE) • AWS • Databricks • PySpark • SQL**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osamamustafa32/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:osamamustafa32@gmail.com)
+![Status](https://img.shields.io/badge/Status-Immediate%20Joiner-2EA44F?style=for-the-badge)
+
+</div>
+
+---
+### ⚙️ Production Engineering Focus
+- **Hybrid Ingestion at Scale:** Real-time CDC & batch ingestion (`Kinesis`, `Glue`, `S3`) decoupling source DBs for 150+ GB/day telemetry.
+- **Data Quality & Incident Prevention:** Automated `PySpark` validation gates + `S3/SQS DLQ` isolating malformed payloads and schema drift before BI.
+- **Spark & Compute Optimization:** Modular `Databricks` pipelines resolving skew & shuffles (`AQE`, broadcast joins, `Delta Lake`) to lower cluster costs.
+- **Orchestration & SLA Ownership:** `Step Functions` + `CloudWatch` CI/CD workflows, `Redshift` star schemas, reconciliation & idempotent `Delta MERGE` backfills.
+---
+
+### 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,aws,kafka,docker,mysql,postgres,git,linux,githubactions" alt="Core Tech Icons" />
+</p>
+
+- **Data & Lakehouse:** Python, SQL, PySpark, Apache Spark, Databricks, Delta Lake, Delta Live Tables (DLT), Unity Catalog
+- **AWS Ecosystem:** S3, Glue, Kinesis, Redshift, Step Functions, SQS, EventBridge, DynamoDB Streams, Lambda, Athena, CloudWatch
+- **Streaming & Orchestration:** Apache Kafka, Apache Airflow, Snowflake, Docker, Git, CI/CD, Dimensional Modeling (Star Schema, SCD2)
+
+---
+
+### 🏗️ Featured Data Engineering Architectures
+
+| Project | End-to-End Flow | Stack |
+|---|---|---|
+| 📅 [**Booking Event-Driven Pipeline**](https://github.com/OsamaMustafa32/Booking-Event-Driven-Data-Pipeline) | `S3 → EventBridge → Step Functions → Glue (PySpark DQ & Circuit Breaker) → Redshift` | AWS Glue, Step Functions, PySpark, Redshift, SNS |
+| 🏬 [**Enterprise Retail Lakehouse**](https://github.com/OsamaMustafa32/Enterprise_Retail_Data_Lakehouse) | `Bronze → Silver (DQ Expectations & SCD2) → Gold` governed Medallion Lakehouse | Databricks, DLT, Delta Lake, Unity Catalog, PySpark |
+| 💳 [**Real-Time Transaction CDC**](https://github.com/OsamaMustafa32/Realtime-Transaction-CDC-Pipeline) | `API Gateway → DynamoDB Streams → Kinesis → S3 Data Lake → Athena` | Kinesis, DynamoDB Streams, S3, Athena, Python |
+| ⚡ [**Real-Time Profile Ingestion**](https://github.com/OsamaMustafa32/Realtime-Profile-Ingestion-Pipeline) | `REST API → Kafka → Spark Structured Streaming → Cassandra` (Containerized) | Kafka, Spark Streaming, Airflow, Docker, Cassandra |
